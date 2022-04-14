@@ -20,7 +20,7 @@
 
 
 ## `restaurants`
-| column name  |   | data type |   |details  |
+| column  |   | data type |   |details  |
 |--------------|---|-----------|---|---------|
 |  `id` |   | integer  |   | not null, primary key  |
 | `name`  |   | string  |   | not null |
@@ -33,7 +33,7 @@
 * `has_many reservations`
 
 ## `reviews`
-| column name  |   | data type |   |details  |
+| column  |   | data type |   |details  |
 |--------------|---|-----------|---|---------|
 |  `id` |   | integer  |   | not null, primary key  |
 | `body`  |   | string  |   | not null |
@@ -48,7 +48,7 @@
 * `belongs to restaurant`
 
 ## `reservations`
-| column name  |   | data type |   |details  |
+| column  |   | data type |   |details  |
 |--------------|---|-----------|---|---------|
 |  `id` |   | integer  |   | not null, primary key  |
 | `user_id`  |   | integer  |   |  not null, foreign key |
@@ -64,8 +64,8 @@
 * `belongs to user`
 * `belongs to restaurant`
 
-## `fav_restaurants`
-| column name  |   | data type |   |details  |
+## `saved_restaurants`
+| column  |   | data type |   |details  |
 |--------------|---|-----------|---|---------|
 |  `id` |   | integer  |   | not null, primary key  |
 | `user_id`  |   | integer  |   |  not null, indexed, foreign key |
