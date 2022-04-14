@@ -23,9 +23,9 @@ myTable, an OpenTable clone, is an application which allows users to make reserv
 * logged-in users can leave reviews w/ratings
 * All users can view ratings and reviews
 
-### 6. Favorite a Restaurant (2 days)
-* Logged in users have a "favorites" list of restaurants
-* Logged-in users can add or delete favorites
+### 6. Save Restaurant (2 days)
+* Logged in users have a list of "saved" restaurants on their profile page
+* Logged-in users can save and un-save from their saved list
 
 ## 7. Production README (1/2 day)
 
