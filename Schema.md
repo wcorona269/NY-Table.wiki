@@ -26,6 +26,7 @@
 | `name`  |   | string  |   | not null |
 | `address`  |   | string  |   |  not null |
 | `menu` |   | string  |   | not null  |
+| `phone` |   | integer  |   | not null  |
 | `created_at` |   | datetime  |   | not null   |
 | `updated_at` |   | datetime  |   | not null   |
 
