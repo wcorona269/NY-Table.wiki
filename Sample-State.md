@@ -22,7 +22,7 @@
                 cuisines: "Italian, American, Farm-to-table",
                 address: "403 E 12th St, New York, NY 10009",
                 menu: "Ricotta Meatballs, Sourdough Bread",
-                phone: 123-456-7890
+                phone: 123-456-7890,
                 priceRange: 3,
             },
             26: {
@@ -31,7 +31,7 @@
                 cuisines: "Italian, Comfort Food",
                 address: "45 Mercer Street, New York, NY 10013",
                 menu: "Mozz Chips, Penne Vodka",
-                phone: 123-456-7890
+                phone: 123-456-7890,
                 priceRange: 2,
             },
           
