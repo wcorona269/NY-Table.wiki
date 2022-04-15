@@ -40,8 +40,12 @@
 | column  |   | data type |   |details  |
 |--------------|---|-----------|---|---------|
 |  `id` |   | integer  |   | not null, primary key  |
+| `overall_rating`  |   | integer  |   | not null |
+| `food_rating`  |   | integer  |   | not null |
+| `service_rating`  |   | integer  |   | not null |
+| `ambiance_rating`  |   | integer  |   | not null |
 | `body`  |   | string  |   | not null |
-| `rating`  |   | integer  |   | not null |
+
 | `author_id`  |   | integer  |   |  not null, foreign key |
 | `rest_id` |   | integer  |   |  not null, foreign key  |
 | `created_at` |   | datetime  |   | not null   |
@@ -50,6 +54,10 @@
 * `author_id` and `rest_id` associate review to user and restaurant
 * `belongs to user`
 * `belongs to restaurant`
+*  validates `:overall_rating`, numericality: { in: 1..5 }
+*  validates `:food_rating`, numericality: { in: 1..5 }
+*  validates `:service_rating`, numericality: { in: 1..5 }
+*  validates `:ambiance_rating`, numericality: { in: 1..5 }
 
 ## `reservations`
 | column  |   | data type |   |details  |
