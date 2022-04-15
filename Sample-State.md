@@ -39,14 +39,20 @@
             3: {
                 id: 3,
                 body: "My soda was flat!",
-                rating: 2,
+                overall_rating: 2,
+                food_rating: 2,
+                service_rating: 2,
+                ambiance_rating: 2,
                 authorId: 1,
                 restId: 26,
             },
             8: {
                 id: 8,
                 body: "Can't wait to come back!",
-                rating: 4,
+                overall_rating: 5,
+                food_rating: 5,
+                service_rating: 4,
+                ambiance_rating: 5,
                 authorId: 2,
                 restId: 26,
             },
@@ -67,7 +73,7 @@
                 time: 19:45
             },
         },
-        saved_restaraunts: {
+        savedRestaraunts: {
             4: {
                 id: 4,
                 userId: 1,
@@ -91,7 +97,7 @@
     },
     session: {
         currentUserId: 2,
-        saved_restaraunts: [25, 26]
+        savedRestaraunts: [25, 26]
     },
     errors: {
         signUp: ["Please fill out the required information"],
