@@ -24,6 +24,8 @@
 |--------------|---|-----------|---|---------|
 |  `id` |   | integer  |   | not null, primary key  |
 | `name`  |   | string  |   | not null |
+| `cuisines` |   | string  |   | not null  |
+| `price_range` |   | integer  |   | not null  |
 | `address`  |   | string  |   |  not null |
 | `phone` |   | integer  |   | not null  |
 | `menu` |   | string  |   | not null  |
