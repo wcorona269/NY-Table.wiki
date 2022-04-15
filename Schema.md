@@ -34,6 +34,7 @@
 
 * `has_many reviews`
 * `has_many reservations`
+*  validates :price_range, numericality: { in: 18..65 }
 
 ## `reviews`
 | column  |   | data type |   |details  |
