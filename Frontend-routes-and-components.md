@@ -24,8 +24,8 @@
   * `/`
      * `SearchBar` - includes RSVP criteria (date, time, party size)
      * `RestarauntTheme1` - (Render different lists of restaurants under different "themes" (i.e. Award-Winning, Takeout, Italian). Render each list as a component.
-        * ThemeIndex
-          * ThemeIndexItem
+        * `ThemeIndex`
+          * `ThemeIndexItem`
      * `RestaurantTheme2`
   * `/users/:userId`
      * `RsvpsIndex`
