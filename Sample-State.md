@@ -62,8 +62,9 @@
                 id: 3,
                 userId: 1,
                 restId: 25,
-                date: 2022/03/10,
-                time: 16:00
+                res_date: 2022/03/10,
+                res_time: 16:00
+                party_size: 5
             },
             4: {
                 id: 4,
@@ -71,6 +72,7 @@
                 restId: 26,
                 date: 2022/06/15,
                 time: 19:45
+                party_size: 2
             },
         },
         savedRestaraunts: {
