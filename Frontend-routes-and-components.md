@@ -40,6 +40,8 @@
       * `RestShow`
          * `Header` - Includes ratings, reviews, price range, and cuisine type
          * `Photos`
+            * `PhotosIndex`
+               * `PhotosIndexItem`
          * `RsvpForm`
          * `MenuDetails`
          * `ContactDetails`
