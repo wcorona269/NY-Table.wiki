@@ -63,7 +63,7 @@
                 userId: 1,
                 restId: 25,
                 res_date: 2022/03/10,
-                res_time: 16:00
+                res_time: 16:00,
                 party_size: 5
             },
             4: {
@@ -71,7 +71,7 @@
                 userId: 2,
                 restId: 26,
                 date: 2022/06/15,
-                time: 19:45
+                time: 19:45,
                 party_size: 2
             },
         },
