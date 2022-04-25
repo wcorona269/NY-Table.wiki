@@ -1,5 +1,5 @@
 Welcome to the myTable wiki!\
-** Live link coming soon! **
+<em/>Live link coming soon!<em/>
 
 # myTable Design Documents
 
