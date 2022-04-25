@@ -63,7 +63,7 @@
 | `updated_at` |   | datetime  |   | not null   |
 
 * `author_id` and `rsvp_id` associate review to user and restaurant
-* index on `rsvp_id`, scope: `author_id`, unique: true`
+* index on `rsvp_id`, scope: `author_id`, unique: true
 * `belongs to user`
 * `belongs to restaurant`
 *  validates `:overall_rating`, numericality: { in: 1..5 }
@@ -82,6 +82,9 @@
 |   `party_size`      |    |  integer       |    |    not null    |
 | `created_at` |   | datetime  |   | not null   |
 | `updated_at` |   | datetime  |   | not null   |
+
+* index on `user_id`, scope: `rest_id`, unique: true
+
 
 * `user_id` and `rest_id` associate reservation to user and restaurant
 * `party size` specifies number of people in reservation
