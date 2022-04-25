@@ -1,7 +1,7 @@
 ## Frontend Routes
 
 ### For All Users
-* `/index` - homepage
+* `/` - homepage
    * `splash`
 * `/rests/:restId` - restaraunt show page
 * `/login` 
@@ -21,9 +21,11 @@
 * `/rsvps/:rsvpId/edit` - available when session user_id and RSVP user_id match
 
 ### Components
-  * `/index`
+  * `/`
      * `SearchBar` - includes RSVP criteria (date, time, party size)
      * `RestarauntTheme1` - (Render different lists of restaurants under different "themes" (i.e. Award-Winning, Takeout, Italian). Render each list as a component.
+        * ThemeIndex
+          * ThemeIndexItem
      * `RestaurantTheme2`
   * `/users/:userId`
      * `RsvpsIndex`
