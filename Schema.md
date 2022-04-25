@@ -26,14 +26,23 @@
 | column  |   | data type |   |details  |
 |--------------|---|-----------|---|---------|
 |  `id` |   | integer  |   | not null, primary key  |
-| `name`  |   | string  |   | not null |
+| `name`  |   | string  |   | not null, unique |
+| `description` |   | string  |   | not null  |
 | `cuisines` |   | string  |   | not null  |
 | `price_range` |   | integer  |   | not null  |
 | `address`  |   | string  |   |  not null |
 | `phone` |   | integer  |   | not null  |
 | `menu` |   | string  |   | not null  |
+| `menu` |   | string  |   | not null  |
 | `created_at` |   | datetime  |   | not null   |
 | `updated_at` |   | datetime  |   | not null   |
+
+## `photos`
+| column  |   | data type |   |details  |
+|--------------|---|-----------|---|---------|
+|  `id` |   | integer  |   | not null, primary key  |
+| `rest_id`  |   | string  |   | not null, unique |
+| `image_url` |   | string  |   | not null  |
 
 * `has_many reviews`
 * `has_many reservations`
@@ -85,6 +94,8 @@
 |  `id` |   | integer  |   | not null, primary key  |
 | `user_id`  |   | integer  |   |  not null, indexed, foreign key |
 | `rest_id` |   | integer  |   |  not null, indexed, foreign key  |
+| `created_at` |   | datetime  |   | not null   |
+| `updated_at` |   | datetime  |   | not null   |
 
 * `user_id` references users
 * `rest_id` references restaurants
