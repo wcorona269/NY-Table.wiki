@@ -39,6 +39,7 @@
   * `/rests/:restId`
       * `RestShow`
          * `Header` - Includes ratings, reviews, price range, and cuisine type
+         * `Photos`
          * `RsvpForm`
          * `MenuDetails`
          * `ContactDetails`
