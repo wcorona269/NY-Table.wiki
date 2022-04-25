@@ -63,7 +63,7 @@
 | `updated_at` |   | datetime  |   | not null   |
 
 * `author_id` and `rsvp_id` associate review to user and restaurant
-* index on `author_id, scope: `rsvp_id`, unique: true`
+* index on `rsvp_id`, scope: `author_id`, unique: true`
 * `belongs to user`
 * `belongs to restaurant`
 *  validates `:overall_rating`, numericality: { in: 1..5 }
