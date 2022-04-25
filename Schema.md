@@ -58,11 +58,12 @@
 | `ambiance_rating`  |   | integer  |   | not null |
 | `body`  |   | string  |   | not null |
 | `author_id`  |   | integer  |   |  not null, foreign key |
-| `rest_id` |   | integer  |   |  not null, foreign key  |
+| `rsvp_id` |   | integer  |   |  not null, foreign key  |
 | `created_at` |   | datetime  |   | not null   |
 | `updated_at` |   | datetime  |   | not null   |
 
-* `author_id` and `rest_id` associate review to user and restaurant
+* `author_id` and `rsvp_id` associate review to user and restaurant
+* index on `author_id, scope: `rsvp_id`, unique: true`
 * `belongs to user`
 * `belongs to restaurant`
 *  validates `:overall_rating`, numericality: { in: 1..5 }
