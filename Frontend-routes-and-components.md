@@ -27,6 +27,8 @@
         * `ThemeIndex`
           * `ThemeIndexItem`
      * `RestaurantTheme2`
+        * `ThemeIndex`
+          * `ThemeIndexItem`
   * `/users/:userId`
      * `RsvpsIndex`
         * `RsvpIndexItem`
