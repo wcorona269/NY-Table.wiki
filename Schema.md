@@ -57,7 +57,6 @@
 | `service_rating`  |   | integer  |   | not null |
 | `ambiance_rating`  |   | integer  |   | not null |
 | `body`  |   | string  |   | not null |
-
 | `author_id`  |   | integer  |   |  not null, foreign key |
 | `rest_id` |   | integer  |   |  not null, foreign key  |
 | `created_at` |   | datetime  |   | not null   |
