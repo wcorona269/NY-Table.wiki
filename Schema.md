@@ -10,6 +10,7 @@
 | `email`  |   | string  |   | not null, indexed, unique  |
 | `phone_number`  |   | integer  |   | not null, indexed, unique  |
 | `city_id`  |   | integer  |   | not null  |
+| `dname`  |   | string  |   |  |
 | `password_digest` |   | string  |   | not null  |
 | `session_token`   |   | string  |   | not null, indexed, unique |
 | `created_at` |   | datetime  |   | not null   |
