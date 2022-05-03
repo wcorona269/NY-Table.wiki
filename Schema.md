@@ -46,6 +46,8 @@
 | `price_range` |   | integer  |   | not null  |
 | `address`  |   | string  |   |  not null |
 | `phone` |   | integer  |   | not null  |
+| `latitude` |   | float  |   | not null  |
+| `longitude` |   | float  |   | not null  |
 | `created_at` |   | datetime  |   | not null   |
 | `updated_at` |   | datetime  |   | not null   |
 
