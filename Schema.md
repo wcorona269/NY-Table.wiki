@@ -23,6 +23,17 @@
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
+## `cities`
+| column  |   | data type |   |details  |
+|--------------|---|-----------|---|---------|
+|  `id` |   | integer  |   | not null, primary key  |
+|  `name` |   | string  |   | not null  |
+|  `state` |   | string  |   | not null|
+| `created_at` |   | datetime  |   | not null   |
+| `updated_at` |   | datetime  |   | not null   |
+
+* `has-many users`
+* `has-many restaurants`
 
 ## `restaurants`
 | column  |   | data type |   |details  |
