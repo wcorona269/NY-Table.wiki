@@ -9,11 +9,13 @@
 | `username`  |   | string  |   | not null, indexed, unique  |
 | `email`  |   | string  |   | not null, indexed, unique  |
 | `phone_number`  |   | integer  |   | not null, indexed, unique  |
+| `city_id`  |   | integer  |   | not null  |
 | `password_digest` |   | string  |   | not null  |
 | `session_token`   |   | string  |   | not null, indexed, unique |
 | `created_at` |   | datetime  |   | not null   |
 | `updated_at` |   | datetime  |   | not null   |
 
+* `belongs_to city`
 * `has_many reviews`
 * `has_many reservations`
 * `has_many saved_rests` (saved restaurants)
@@ -26,6 +28,7 @@
 | column  |   | data type |   |details  |
 |--------------|---|-----------|---|---------|
 |  `id` |   | integer  |   | not null, primary key  |
+| `city_id`  |   | integer  |   | not null  |
 | `name`  |   | string  |   | not null, unique |
 | `description` |   | string  |   | not null  |
 | `cuisines` |   | string  |   | not null  |
@@ -37,16 +40,17 @@
 | `created_at` |   | datetime  |   | not null   |
 | `updated_at` |   | datetime  |   | not null   |
 
+* `belongs_to city`
+* `has_many reviews`
+* `has_many reservations`
+*  validates `:price_range`, numericality: { in: 1..4 }
+
 ## `photos`
 | column  |   | data type |   |details  |
 |--------------|---|-----------|---|---------|
 |  `id` |   | integer  |   | not null, primary key  |
 | `rest_id`  |   | string  |   | not null, unique |
 | `image_url` |   | string  |   | not null  |
-
-* `has_many reviews`
-* `has_many reservations`
-*  validates `:price_range`, numericality: { in: 1..4 }
 
 ## `reviews`
 | column  |   | data type |   |details  |
@@ -84,8 +88,6 @@
 | `updated_at` |   | datetime  |   | not null   |
 
 * index on `user_id`, scope: `rest_id`, unique: true
-
-
 * `user_id` and `rest_id` associate reservation to user and restaurant
 * `party size` specifies number of people in reservation
 * `belongs to user`
