@@ -15,25 +15,12 @@
 | `created_at` |   | datetime  |   | not null   |
 | `updated_at` |   | datetime  |   | not null   |
 
-* `belongs_to city`
 * `has_many reviews`
 * `has_many reservations`
 * `has_many saved_rests` (saved restaurants)
 * index on `username, unique: true`
 * index on `email, unique: true`
 * index on `session_token, unique: true`
-
-## `cities`
-| column  |   | data type |   |details  |
-|--------------|---|-----------|---|---------|
-|  `id` |   | integer  |   | not null, primary key  |
-|  `name` |   | string  |   | not null  |
-|  `state` |   | string  |   | not null|
-| `created_at` |   | datetime  |   | not null   |
-| `updated_at` |   | datetime  |   | not null   |
-
-* `has-many users`
-* `has-many restaurants`
 
 ## `restaurants`
 | column  |   | data type |   |details  |
@@ -51,7 +38,6 @@
 | `created_at` |   | datetime  |   | not null   |
 | `updated_at` |   | datetime  |   | not null   |
 
-* `belongs_to city`
 * `has_many reviews`
 * `has_many reservations`
 *  validates `:price_range`, numericality: { in: 1..4 }
